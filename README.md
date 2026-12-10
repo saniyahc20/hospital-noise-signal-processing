@@ -41,6 +41,46 @@ This project investigates ambient noise across healthcare environments using a M
 - Advocate exhibited the lowest mean A-weighted RMS amplitude in both emergency department comparisons.
 - All 654 recordings were successfully processed.
 
+- ## Results and Visualizations
+
+### Time-Domain Analysis
+
+Example audio waveform collected from an emergency department waiting area, illustrating variations in digital signal amplitude over time.
+
+![Time-Domain Waveform](figures/Time_Domain_Waveform.png)
+
+### A-Weighting Analysis
+
+Comparison of the original and A-weighted frequency spectra, demonstrating the attenuation of low-frequency components.
+
+![A-Weighting Comparison](figures/A_Weighting_Comparison.png)
+
+### Outpatient Department Results
+
+Comparison of mean A-weighted RMS amplitudes across outpatient waiting areas and corridors. Error bars represent one standard deviation.
+
+![Outpatient Comparison](figures/Outpatient_Comparison.png)
+
+### Emergency Department Results
+
+Comparison of mean A-weighted RMS amplitudes across emergency department waiting areas and corridors. Error bars represent one standard deviation.
+
+![Emergency Comparison](figures/Emergency_Comparison.png)
+
+### Statistical Distribution
+
+Distribution of A-weighted RMS amplitudes across hospital locations, illustrating variability, medians, and outliers.
+
+![Statistical Distribution](figures/AWeighted_RMS_Boxplots.png)
+
+### Exploratory Reference Analysis
+
+Relative digital amplitude comparison using an uncalibrated audio reference. These results do not represent absolute sound pressure levels.
+
+![Reference Comparison](figures/Exploratory_Reference_Difference.png)
+
+[View additional reference comparison](figures/Exploratory_Reference_Comparison.png)
+
 ## Technical Skills and Tools
 
 - MATLAB
