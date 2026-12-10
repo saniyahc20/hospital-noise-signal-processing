@@ -108,7 +108,7 @@ Relative digital amplitude comparison using an uncalibrated audio reference. The
 
 For automatic location classification, audio filenames should contain identifiers such as `waiting room`, `waiting area`, `lobby`, `corridor`, or `hallway`.
 
-Custom analysis mode supports one hospital and department per run.
+Custom analysis mode requires all recordings within the selected input folder to belong to the same hospital and department, as the specified hospital and department labels are applied to all recordings.
 
 ### Generated Outputs
 
