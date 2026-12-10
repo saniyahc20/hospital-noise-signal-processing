@@ -124,6 +124,21 @@ Custom analysis mode requires all recordings within the selected input folder to
 
 The original hospital audio dataset is not publicly available. Users can run the algorithm using their own authorized audio recordings.
 
+## Algorithm Validation
+
+The standalone MATLAB implementation was tested using
+125 outpatient audio recordings collected at UI Health.
+
+- Successfully processed all 125 recordings.
+- Correctly classified 73 waiting area and 52 corridor recordings.
+- Reproduced the original project’s mean A-weighted RMS
+  amplitudes and exploratory reference-based results.
+- Completed audio processing in 9.68 seconds with no
+  processing or classification errors.
+
+This test demonstrates the reproducibility of the original
+signal-processing methodology using the standalone implementation.
+
 ## Limitations
 
 The audio recordings were not acoustically calibrated. Results represent recorded digital signal amplitudes rather than absolute sound pressure levels. The exploratory comparison with a nominal 35 dB(A) audio reference does not establish compliance with or exceedance of WHO noise guidelines but provides a framework for future implementation using calibrated acoustic measurements.
