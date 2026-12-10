@@ -91,6 +91,39 @@ Relative digital amplitude comparison using an uncalibrated audio reference. The
 - Descriptive statistics
 - Data visualization
 
+- ## Requirements
+
+- MATLAB R2020b or newer
+- MATLAB Audio Toolbox
+- Audio recordings in WAV format
+
+## How to Run the Algorithm
+
+1. Download `Hospital_Noise_Analysis.m`.
+2. Open the script in MATLAB.
+3. Run the script and select the folder containing your audio recordings.
+4. Enter the hospital name and department (Outpatient or Emergency).
+5. Select an optional reference audio file or cancel to skip reference analysis.
+6. Review the generated results in the `Analysis_Results` folder.
+
+For automatic location classification, audio filenames should contain identifiers such as `waiting room`, `waiting area`, `lobby`, `corridor`, or `hallway`.
+
+Custom analysis mode supports one hospital and department per run.
+
+### Generated Outputs
+
+- Individual audio signal measurements
+- Peak and RMS amplitude calculations
+- Dominant frequency measurements
+- A-weighted RMS amplitudes
+- Time-domain waveforms
+- Frequency-domain spectra
+- Statistical summaries and comparative visualizations
+- Audio quality-control reports
+- Excel results workbook
+
+The original hospital audio dataset is not publicly available. Users can run the algorithm using their own authorized audio recordings.
+
 ## Limitations
 
 The audio recordings were not acoustically calibrated. Results represent recorded digital signal amplitudes rather than absolute sound pressure levels. The exploratory comparison with a nominal 35 dB(A) audio reference does not establish compliance with or exceedance of WHO noise guidelines but provides a framework for future implementation using calibrated acoustic measurements.
